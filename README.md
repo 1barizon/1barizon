@@ -1,8 +1,7 @@
-### Hey, I'm 1barizon
+### Hey, I'm barizon
 
 I work on optimization research and rocketry software. Right now I'm focused on the **Target Set Selection (TSS)** problem, and I lead telemetry at Serra Rocketry.
 
-Paper coming soon. 
 
 #### Building
 
