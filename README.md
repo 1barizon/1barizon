@@ -13,6 +13,3 @@ I work on optimization research and rocketry software. Right now I'm focused on 
 
 - **[RocketPy](https://github.com/RocketPy-Team/RocketPy)** - Open-source trajectory simulation for rockets. 
 
-## Pinned Loading
-
-Pinned repos will go here once they're public.
